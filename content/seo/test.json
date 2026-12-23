@@ -1,0 +1,35 @@
+{
+  "title": "Lab Test Details — Sample, Preparation, Turnaround & Price | Niriksha Diagnostics",
+  "description": "What the test measures in plain language, sample type and container, fasting and preparation, turnaround, sample price and packages that include it.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1615461066159-fea0960485d5?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Lab Test Details — Sample, Preparation, Turnaround & Price | Niriksha Diagnostics",
+    "description": "What the test measures in plain language, sample type and container, fasting and preparation, turnaround, sample price and packages that include it.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Lab Test Details — Sample, Preparation, Turnaround & Price | Niriksha Diagnostics",
+    "description": "What the test measures in plain language, sample type and container, fasting and preparation, turnaround, sample price and packages that include it."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "MedicalTest",
+    "name": "Laboratory test",
+    "provider": {
+      "@type": "MedicalBusiness",
+      "name": "Niriksha Diagnostics"
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FCFCFA\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

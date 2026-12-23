@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "Niriksha Diagnostics",
+  "siteUrl": "",
+  "contentDir": "content",
+  "blocksDir": "src/blocks"
+}

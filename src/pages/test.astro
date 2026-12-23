@@ -1,0 +1,121 @@
+---
+// Migrated from test.html. Texts, links and images live in content/data/test.json.
+import data from '../../content/data/test.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/test.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"test"},"styles":["https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='lb.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#081A1E':'#FCFCFA');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main" tabindex="-1">
+  <div id="test-page">
+    <section class="hero hair-grid">
+      <div class="wrap pb-12 pt-8">
+        <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-sm text-muted"><a {...cms.field('link1', 'link', { class: "hover:text-ink" })}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><a {...cms.field('link2', 'link', { class: "hover:text-ink" })}><span data-cms-text>{cms.text('link2.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" class="text-ink" id="crumb">Test</span></nav>
+        <div class="mt-6 grid gap-8 lg:grid-cols-[1fr_340px] lg:items-end">
+          <div>
+            <div class="flex flex-wrap items-center gap-2" id="t-tags"></div>
+            <h1 class="h-display mt-5 !text-[clamp(2.4rem,1.5rem+3.6vw,4.4rem)]" id="t-name">Test</h1>
+            <p class="mt-3 text-sm text-muted" id="t-aka"></p>
+          </div>
+          <div class="rounded-2xl border border-line bg-surface p-5 shadow-soft">
+            <p {...cms.field('text1', 'text', { class: "text-xs font-semibold uppercase tracking-[0.14em] text-muted" })}>{cms.text('text1')}</p>
+            <p class="price mt-2 !text-5xl" id="t-price">৳0</p>
+            <p class="mt-1 text-xs text-muted" id="t-fee"></p>
+            <div class="mt-4 grid gap-2">
+              <button type="button" class="btn add-btn btn-block" id="t-add" data-add><i data-lucide="plus" data-add-icon aria-hidden="true"></i><span data-add-label>Add</span></button>
+              <a {...cms.field('link3', 'link', { class: "btn btn-primary btn-block" })}><i data-lucide="calendar-clock" aria-hidden="true"></i> <span data-cms-text>{cms.text('link3.text')}</span></a>
+            </div>
+          </div>
+        </div>
+        <dl class="fact-grid mt-8" id="t-facts"></dl>
+        <div class="mt-4" id="t-alert"></div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="wrap grid gap-10 lg:grid-cols-[1fr_320px]">
+        <div class="min-w-0">
+          <div class="tabs" role="tablist" aria-label="About this test">
+            <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0" data-hash="overview" {...cms.field('text2', 'text', { class: "tab" })}>{cms.text('text2')}</button>
+            <button type="button" role="tab" id="tab-prep" aria-controls="panel-prep" aria-selected="false" tabindex="-1" data-hash="preparation" {...cms.field('text3', 'text', { class: "tab" })}>{cms.text('text3')}</button>
+            <button type="button" role="tab" id="tab-sample" aria-controls="panel-sample" aria-selected="false" tabindex="-1" data-hash="sample" {...cms.field('text4', 'text', { class: "tab" })}>{cms.text('text4')}</button>
+            <button type="button" role="tab" id="tab-faq" aria-controls="panel-faq" aria-selected="false" tabindex="-1" data-hash="faq" {...cms.field('text5', 'text', { class: "tab" })}>{cms.text('text5')}</button>
+          </div>
+          <div class="pt-8">
+            <div role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+              <h2 {...cms.field('text6', 'text', { class: "h-card" })}>{cms.text('text6')}</h2>
+              <p class="lede mt-3" id="t-about"></p>
+              <ul class="measure-list mt-6" id="t-measures"></ul>
+            </div>
+            <div role="tabpanel" id="panel-prep" aria-labelledby="tab-prep" tabindex="0" hidden>
+              <h2 {...cms.field('text7', 'text', { class: "h-card" })}>{cms.text('text7')}</h2>
+              <div class="mt-4 grid gap-3" id="t-prep"></div>
+              <div class="callout callout-teal mt-4"><i data-lucide="pill" aria-hidden="true"></i><p {...cms.field('text8', 'text')}>{cms.text('text8')}</p></div>
+            </div>
+            <div role="tabpanel" id="panel-sample" aria-labelledby="tab-sample" tabindex="0" hidden>
+              <h2 {...cms.field('text9', 'text', { class: "h-card" })}>{cms.text('text9')}</h2>
+              <div class="mt-4 grid gap-3 sm:grid-cols-2" id="t-sample"></div>
+            </div>
+            <div role="tabpanel" id="panel-faq" aria-labelledby="tab-faq" tabindex="0" hidden>
+              <h2 {...cms.field('text10', 'text', { class: "h-card" })}>{cms.text('text10')}</h2>
+              <div class="mt-4" id="t-faq"></div>
+            </div>
+          </div>
+          <div class="disclaimer mt-10"><i data-lucide="stethoscope" aria-hidden="true"></i><p><strong {...cms.field('text11', 'text')}>{cms.text('text11')}</strong> <span {...cms.field('text12', 'text')}>{cms.text('text12')}</span></p></div>
+        </div>
+        <aside class="grid content-start gap-4">
+          <div class="rounded-2xl border border-line bg-surface p-5">
+            <p {...cms.field('text13', 'text', { class: "text-xs font-semibold uppercase tracking-[0.14em] text-muted" })}>{cms.text('text13')}</p>
+            <div class="mt-3 grid gap-3" id="t-panels"></div>
+          </div>
+          <div class="rounded-2xl border border-line bg-surface p-5">
+            <p {...cms.field('text14', 'text', { class: "text-xs font-semibold uppercase tracking-[0.14em] text-muted" })}>{cms.text('text14')}</p>
+            <p {...cms.field('text15', 'text', { class: "mt-2 text-sm text-soft" })}>{cms.text('text15')}</p>
+            <a id="t-wa" {...cms.field('link4', 'link', { class: "btn btn-wa btn-block mt-4" })}><i data-lucide="message-circle" aria-hidden="true"></i> <span data-cms-text>{cms.text('link4.text')}</span></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-sm border-t border-line bg-surface-2">
+      <div class="wrap">
+        <p {...cms.field('text16', 'text', { class: "eyebrow" })}>{cms.text('text16')}</p>
+        <h2 class="h-section mt-4"><span {...cms.field('text17', 'text')}>{cms.text('text17')}</span> <em {...cms.field('text18', 'text')}>{cms.text('text18')}</em>.</h2>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" id="t-related"></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="wrap" id="test-notfound" hidden>
+    <div class="notfound">
+      <span class="empty-icon"><i data-lucide="test-tube-diagonal" aria-hidden="true"></i></span>
+      <h1 class="h-section"><span {...cms.field('text19', 'text')}>{cms.text('text19')}</span> <em {...cms.field('text20', 'text')}>{cms.text('text20')}</em>.</h1>
+      <p {...cms.field('text21', 'text', { class: "lede" })}>{cms.text('text21')}</p>
+      <div class="flex flex-wrap gap-2" id="nf-list"></div>
+      <a {...cms.field('link5', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link5.text')}</span></a>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<div id="site-sticky"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/basket.js"></script>
+<script is:inline src="/assets/js/app.js"></script>
+
+</BaseLayout>

@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#0F7C8A",
+    "primaryContrast": "#FFFFFF",
+    "background": "#FCFCFA",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F4F6F4",
+    "text": "#0E2C33",
+    "muted": "#55696D",
+    "border": "#E3E8E6"
+  },
+  "fonts": {
+    "heading": "'Instrument Serif', Georgia, serif",
+    "body": "'Inter', 'ui-sans-serif', system-ui, sans-serif"
+  },
+  "radius": "1rem",
+  "containerWidth": "77.5rem"
+}

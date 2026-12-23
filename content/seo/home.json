@@ -1,0 +1,48 @@
+{
+  "title": "Niriksha Diagnostics — Lab Tests, Health Packages & Home Sample Collection in Dhaka",
+  "description": "Search lab tests and health-check packages, read sample type, preparation and turnaround, and book a home sample collection in Dhaka on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1615461066159-fea0960485d5?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Niriksha Diagnostics — Accurate reports, at your door",
+    "description": "Search lab tests and health-check packages, read sample type, preparation and turnaround, and book a home sample collection in Dhaka on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Niriksha Diagnostics — Accurate reports, at your door",
+    "description": "Search lab tests and health-check packages, read sample type, preparation and turnaround, and book a home sample collection in Dhaka on WhatsApp."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "additionalType": "https://schema.org/DiagnosticLab",
+    "name": "Niriksha Diagnostics",
+    "description": "Diagnostic laboratory in Dhaka with home sample collection and reports on WhatsApp and email.",
+    "telephone": "+8801700000000",
+    "email": "care@niriksha.example",
+    "priceRange": "৳",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "House 27, Road 8, Dhanmondi",
+      "addressLocality": "Dhaka",
+      "postalCode": "1205",
+      "addressCountry": "BD"
+    },
+    "openingHours": [
+      "Sa-Th 07:00-21:00",
+      "Fr 08:00-13:00"
+    ],
+    "areaServed": "Dhaka"
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FCFCFA\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

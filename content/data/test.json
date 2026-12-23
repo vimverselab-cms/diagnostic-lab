@@ -1,0 +1,58 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link2": {
+    "text": "Tests",
+    "href": "/#tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Sample price",
+  "link3": {
+    "text": "Book collection",
+    "href": "/booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Overview",
+  "text3": "Preparation",
+  "text4": "Sample & turnaround",
+  "text5": "FAQ",
+  "text6": "What this test measures",
+  "text7": "How to prepare",
+  "text8": "Keep taking your prescribed medicines unless your doctor tells you otherwise. Tell the technician what you take.",
+  "text9": "Sample and turnaround",
+  "text10": "Common questions",
+  "text11": "Medical disclaimer.",
+  "text12": "This page is general, educational information about a laboratory test. It is not a diagnosis, treatment advice or an interpretation of any result. Results must be discussed with your doctor. If you feel unwell now, contact your doctor or call 999.",
+  "text13": "Included in",
+  "text14": "Questions about this test?",
+  "text15": "Send your prescription and we will confirm the right test and price.",
+  "link4": {
+    "text": "Ask on WhatsApp",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text16": "Related tests",
+  "text17": "Often booked",
+  "text18": "alongside",
+  "text19": "We could not find",
+  "text20": "that test",
+  "text21": "The link may be old or mistyped. Search our list or try one of these common tests.",
+  "link5": {
+    "text": "Browse all tests",
+    "href": "/#tests",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

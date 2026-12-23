@@ -1,0 +1,16 @@
+{
+  "name": "Niriksha Diagnostics",
+  "tagline": "Accurate reports, at your door",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Niriksha Diagnostics",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "care@niriksha.example",
+  "phone": "01700-000000",
+  "address": "House 27, Road 8, Dhanmondi, Dhaka 1205",
+  "social": []
+}
